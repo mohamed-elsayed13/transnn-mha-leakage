@@ -5,7 +5,7 @@
 Code for the paper
 
 > M. Elsayed, S. Mustafa and S. Mohsen, "Oversampling Before Cross-Validation Inflates EEG Motor-Intent Decoding:
-> A Reproduction of TransNN-MHA," IEEE-ICCA 2026 (under review).
+> A Reproduction of TransNN-MHA," IEEE-ICCA 2026 .
 
 It reproduces the 92.39% five-class accuracy reported for TransNN-MHA (Sultan et al., *IEEE Access*, 2025,
 doi:10.1109/ACCESS.2025.3567908) with a re-implementation of the authors' released pipeline, removes its leaks one at a
